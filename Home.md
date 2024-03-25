@@ -1,4 +1,6 @@
-![Image of a beautiful woman](https://www.istockphoto.com/essential/photo/beautiful-successful-latin-woman-smiling-gm1369508766-439254112)# Welcome to the prime-soft wiki!
+![Image of a beautiful woman](https://www.istockphoto.com/essential/photo/beautiful-successful-latin-woman-smiling-gm1369508766-439254112)
+
+# Welcome to the prime-soft wiki!
 
 This is a project done by TheDevOpsSchool Team
 This project is the build of a software that tells weather report.
